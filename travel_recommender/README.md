@@ -1,4 +1,4 @@
-# Travel Recommender
+# AI Travel Destination Recommender
 
 ## Project Overview
 
