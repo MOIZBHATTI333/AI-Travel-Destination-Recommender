@@ -1,0 +1,139 @@
+ID,Cost,Days,Nights,Month,Temperature,Landscape,Activities,Transport,Accommodation,Destination
+1,80000,4,5,June,Mild,Mountains,"Hiking, Camping",Road,Mid-Range,Hunza Valley
+2,75000,3,4,July,Mild,Mountains,"Trekking, Photography",Road,Budget Hotel,Swat Valley
+3,60000,2,4,August,Mild,Mountains,"Hiking, Nature Walk",Road,Budget Hotel,Murree
+4,90000,5,4,May,Mild,Mountains,"Hiking, Cultural Experience",Road,Luxury,Skardu
+5,70000,4,5,September,Mild,Mountains,"Camping, Boating",Road,Mid-Range,Fairy Meadows
+6,85000,4,5,October,Cold,Mountains,"Photography, Hiking",Road,Mid-Range,Khaplu
+7,78000,3,4,November,Cold,Mountains,"Sightseeing, Photography",Road,Budget Hotel,Gilgit
+8,95000,5,6,June,Hot,Coastal,"Beach Activities, Boating",Road,Luxury,Karachi Beach
+9,62000,4,3,July,Hot,Plains,"Cultural Experience, Historical Sites",Road,Budget Hotel,Multan
+10,58000,2,3,August,Hot,Plains,"Shopping, Cultural Experience",Road,Budget Hotel,Lahore
+11,74000,3,4,September,Mild,Plains,"Historical Sites, Museums",Road,Mid-Range,Islamabad
+12,69000,5,4,October,Mild,Plains,"Cultural Experience, Architecture",Road,Budget Hotel,Peshawar
+13,81000,4,5,November,Cold,Mountains,"Snow Sports, Photography",Road,Mid-Range,Malam Jabba
+14,87000,5,6,December,Cold,Mountains,"Snowfall, Skiing",Road,Mid-Range,Nathia Gali
+15,92000,5,6,January,Cold,Mountains,"Snow Activities, Relaxation",Road,Luxury,Ayun Valley
+16,66000,3,4,February,Cold,Mountains,"Trekking, Cultural Sites",Road,Budget Hotel,Chitral
+17,74000,3,4,March,Mild,Plains,"Sightseeing, Museums",Road,Budget Hotel,Taxila
+18,61000,2,3,April,Mild,Plains,"Historical Sites, Cultural Experience",Road,Budget Hotel,Bahawalpur
+19,68000,3,4,May,Hot,Desert,"Camping, Historical Sites",Road,Mid-Range,Cholistan Desert
+20,73000,3,4,June,Hot,Coastal,"Beach Activities, Boat Rides",Road,Mid-Range,Sandspit Beach
+21,59000,2,3,July,Hot,Plains,"Cultural Experience, Food Tours",Road,Budget Hotel,Hyderabad
+22,81000,4,5,August,Hot,Plains,"Historical Sites, Museums",Road,Mid-Range,Sukkur
+23,65000,2,3,September,Mild,Plains,"Cultural Festivals, Shopping",Road,Budget Hotel,Quetta
+24,87000,5,6,October,Mild,Mountains,"Trekking, Camping",Road,Luxury,Minapin Valley
+25,64000,2,3,November,Cold,Mountains,"Photography, Boating",Road,Budget Hotel,Satpara Lake
+26,75000,3,4,December,Cold,Mountains,"Snow Activities, Relaxation",Road,Mid-Range,Shigar
+27,72000,3,4,January,Cold,Mountains,"Trekking, Cultural Sites",Road,Budget Hotel,Hoper Valley
+28,83000,5,6,February,Cold,Mountains,"Photography, Ice Sports",Road,Luxury,Rupal Valley
+29,71000,3,4,March,Mild,Mountains,"Camping, Trekking",Road,Mid-Range,Yasin Valley
+30,69000,4,3,April,Mild,Mountains,"Trekking, Photography",Road,Budget Hotel,Jarogo Waterfall
+31,94000,5,6,May,Mild,Mountains,"Boating, Nature Walk",Road,Luxury,Ratti Gali Lake
+32,86000,4,5,June,Hot,Coastal,"Snorkeling, Boating",Road,Mid-Range,Hawke’s Bay
+33,78000,4,5,July,Mild,Mountains,"Nature Walk, Hiking",Road,Mid-Range,Upper Kachura Lake
+34,71000,3,4,August,Mild,Mountains,"Photography, Camping",Road,Budget Hotel,Babusar Top
+35,93000,5,6,September,Mild,Mountains,"Hiking, Boating",Road,Luxury,Sheosar Lake
+36,66000,4,3,October,Cold,Mountains,"Wildlife, Photography",Road,Budget Hotel,Lulusar Lake
+37,89000,4,5,November,Cold,Mountains,"Snow Activities, Trekking",Road,Mid-Range,Machulo La
+38,85000,4,5,December,Cold,Mountains,"Snow Trekking, Relaxation",Road,Mid-Range,Kutwal Lake
+39,62000,2,3,January,Cold,Mountains,"Snowfall, Sightseeing",Road,Budget Hotel,Gupis Valley
+40,70000,3,4,February,Cold,Mountains,"Ice Skating,Photography",Road,Mid-Range,Kharmang Valley
+41,60000,3,4,April,Mild,Mountains,"Hiking, Photography",Road,Mid-Range,Naltar Valley
+42,90000,4,5,July,Mild,Mountains,"Camping, Boating",Road,Budget Hotel,Fairy Meadows
+43,75000,3,4,August,Cold,Plains,"Cultural Experience, Historical Sites",Road,Budget Hotel,Mohenjo Daro
+44,50000,2,3,March,Hot,Desert,"Photography, Historical Sites",Road,Budget Hotel,Derawar Fort
+45,100000,5,6,September,Mild,Coastal,"Beach Activities, Relaxation",Road,Luxury,Gwadar Beach
+46,85000,4,5,May,Mild,Forest,"Hiking, Wildlife",Road,Mid-Range,Ayubia National Park
+47,70000,3,4,June,Mild,Mountains,"Hiking, Camping",Road,Budget Hotel,Kumrat Valley
+48,95000,5,6,October,Cold,Mountains,"Boating, Photography",Road,Mid-Range,Attabad Lake
+49,45000,3,4,November,Cold,Mountains,"Camping, Photography",Road,Budget Hotel,Shogran
+50,60000,2,3,December,Cold,Desert,"Camping, Photography",Road,Mid-Range,Skardu Cold Desert
+51,80000,4,5,May,Hot,Coastal,"Beach Activities, Boating",Road,Mid-Range,Ormara Beach
+52,72000,2,3,April,Mild,Mountains,"Hiking, Photography",Road,Budget Hotel,Nathia Gali
+53,66000,3,4,August,Mild,Mountains,"Hiking, Wildlife",Road,Budget Hotel,Khunjerab Pass
+54,78000,2,3,July,Hot,Desert,"Cultural Experience, Photography",Road,Budget Hotel,Cholistan Desert
+55,64000,5,4,March,Cold,Mountains,"Hiking, Camping",Road,Budget Hotel,Pir Chinasi
+56,88000,4,5,October,Mild,Mountains,"Boating, Relaxation",Road,Mid-Range,Phander Valley
+57,70000,4,5,June,Hot,Coastal,"Beach Activities, Relaxation",Road,Budget Hotel,Kund Malir Beach
+58,82000,3,4,September,Mild,Mountains,"Hiking, Camping",Road,Mid-Range,Rama Meadows
+59,91000,4,5,February,Cold,Mountains,"Hiking, Photography",Road,Luxury,Deosai Plains
+60,50000,2,3,January,Cold,Mountains,"Cultural Experience, Historical Sites",Road,Budget Hotel,Baltit Fort
+61,76000,3,4,March,Cold,Mountains,"Hiking, Camping",Road,Budget Hotel,Passu Cones
+62,97000,4,5,May,Mild,Mountains,"Boating, Photography",Road,Mid-Range,Borith Lake
+63,84000,3,4,April,Mild,Coastal,"Beach Activities, Water Activities",Road,Mid-Range,Astola Island
+64,90000,5,6,June,Hot,Coastal,"Beach Activities, Boating",Road,Luxury,Manora Beach
+65,35000,3,2,July,Hot,Desert,"Historical Sites, Photography",Road,Budget Hotel,Rohtas Fort
+66,78000,3,4,August,Mild,Mountains,"Hiking, Camping",Road,Mid-Range,Shandur Pass
+67,70000,2,3,September,Mild,Mountains,"Wildlife, Photography",Road,Budget Hotel,Thandiani
+68,67000,3,4,October,Cold,Mountains,"Cultural Experience, Hiking",Road,Budget Hotel,Ranikot Fort
+69,59000,1,2,November,Cold,Plains,"Historical Sites, Photography",Road,Luxury,Lahore Fort
+70,73000,4,3,December,Cold,Plains,"Historical Sites, Cultural Experience",Road,Mid-Range,Shalimar Gardens
+71,75000,3,2,January,Cold,Plains,"Cultural Experience, Shopping",Road,Luxury,Faisal Mosque
+72,25000,3,2,February,Cold,Plains,"Cultural Experience, Historical Sites",Road,Mid-Range,Saidpur Village
+73,54000,2,3,March,Mild,Mountains,"Camping, Photography",Road,Budget Hotel,Arang Kel
+74,96000,6,7,April,Mild,Mountains,"Boating, Relaxation",Road,Luxury,Banjosa Lake
+75,63000,3,4,May,Hot,Plains,"Cultural Experience, Wildlife",Road,Budget Hotel,Ziarat
+76,69000,4,5,June,Mild,Mountains,"Camping, Hiking",Road,Budget Hotel,"Kel, Neelum Valley"
+77,72000,3,4,July,Mild,Plains,"Cultural Experience, Historical Sites",Road,Mid-Range,Harappa
+78,78000,5,6,August,Hot,Coastal,"Beach Activities, Water Activities",Road,Mid-Range,Clifton Beach
+79,83000,3,5,September,Cold,Mountains,"Photography, Wildlife",Road,Mid-Range,Hingol National Park
+80,77000,3,4,October,Mild,Desert,"Camping,Photography",Road,Budget Hotel,Gorakh Hill
+81,69000,2,3,November,Mild,Mountains,"Trekking, Wildlife",Road,Budget Hotel,Leepa Valley
+82,87000,3,4,December,Cold,Mountains,"Skiing, Snowboarding",Road,Mid-Range,Malam Jabba
+83,66000,2,3,January,Cold,Plains,"Cultural Experience, Heritage",Road,Budget Hotel,Multan Shrines
+84,91000,4,5,February,Mild,Plains,"Photography, Historical Sites",Road,Mid-Range,Noor Mahal
+85,75000,3,4,March,Mild,Plains,"Cultural Experience, Heritage",Road,Budget Hotel,Bahawalpur Museum
+86,95000,3,4,April,Hot,Desert,"Camping, Photography",Road,Luxury,Nok Kundi
+87,64000,2,3,May,Mild,Mountains,"Camping, Hiking",Road,Budget Hotel,Hunza Valley
+88,80000,4,5,June,Mild,Mountains,"Adventure Sports, Hiking",Road,Mid-Range,Upper Kachura Lake
+89,72000,3,4,July,Hot,Plains,"Cultural Experience, Photography",Road,Budget Hotel,Tomb of Jahangir
+90,89000,4,5,August,Hot,Plains,"Historical Sites, Religious Tourism",Road,Mid-Range,Shah Rukn-e-Alam Tomb
+91,67000,2,3,September,Mild,Mountains,"Hiking, Relaxation",Road,Budget Hotel,Hoper Glacier
+92,93000,5,6,October,Cold,Mountains,"Adventure Sports, Photography",Road,Luxury,Rush Lake
+93,58000,1,2,November,Mild,Mountains,"Photography, Sightseeing",Road,Budget Hotel,Jarogo Waterfall
+94,76000,3,4,December,Cold,Mountains,"Skiing, Snow Play",Road,Mid-Range,Ratti Gali Lake
+95,81000,3,5,January,Cold,Mountains,"Ice Climbing, Trekking",Road,Luxury,Shimshal Valley
+96,68000,2,3,February,Cold,Mountains,"Hiking, Wildlife",Road,Budget Hotel,Gupis Valley
+97,95000,4,5,March,Mild,Mountains,"Trekking, Sightseeing",Road,Mid-Range,Yasin Valley
+98,72000,2,3,April,Mild,Mountains,"Photography, Boating",Road,Budget Hotel,Karambar Lake
+99,87000,3,4,May,Hot,Plains,"Cultural Experience, Shopping",Road,Mid-Range,Anarkali Bazaar
+100,40000,1,2,June,Hot,Plains,"Historical Sites,Museums",Road,Budget Hotel,Taxila Museum
+101,70000,3,2,July,Mild,Mountains,"Trekking, Photography",Road,Budget Hotel,Minapin Valley
+102,85000,3,4,August,Hot,Plains,"Cultural Tourism, Historical Sites",Road,Mid-Range,Harappa
+103,60000,2,3,September,Mild,Plains,"Museums, Heritage",Road,Budget Hotel,Lok Virsa Museum
+104,88000,4,5,October,Cold,Mountains,"Adventure Sports, Boating",Road,Mid-Range,Attabad Lake
+105,72000,3,4,November,Mild,Mountains,"Photography, Trekking",Road,Budget Hotel,Phandar Valley
+106,97000,3,4,December,Cold,Mountains,"Snow Activities, Hiking",Road,Luxury,"Kel, Neelum Valley"
+107,69000,2,3,January,Mild,Plains,"Historical Exploration, Culture",Road,Budget Hotel,Lahore Fort
+108,93000,4,5,February,Mild,Mountains,"Trekking, Glacier Walk",Road,Mid-Range,Hispar Glacier
+109,58000,1,2,March,Mild,Plains,"Cultural Sites, Religious Tourism",Road,Budget Hotel,Katas Raj Temples
+110,80000,2,3,April,Hot,Plains,"Photography, Culture",Road,Mid-Range,Cholistan Desert
+111,62000,1,2,May,Mild,Plains,"Wildlife Safari, Nature",Road,Budget Hotel,Lal Suhanra National Park
+112,96000,3,4,June,Hot,Plains,"Boating, Family Trip",Road,Luxury,Head Marala
+113,73000,3,4,July,Mild,Mountains,"Trekking, Camping",Road,Budget Hotel,Naltar Valley
+114,87000,3,4,August,Hot,Plains,"Cultural Experience, Monuments",Road,Mid-Range,Faisalabad Clock Tower
+115,71000,2,3,September,Mild,Plains,"Shrines, Religious Tourism",Road,Budget Hotel,Sakhi Sarwar
+116,95000,4,5,October,Cold,Mountains,"Glacier Hike, Trekking",Road,Luxury,Baltoro Glacier
+117,59000,1,2,November,Mild,Plains,Historical Sites,Road,Budget Hotel,Rohtas Fort
+118,82000,2,3,December,Cold,Mountains,"Winter Sports, Trekking",Road,Mid-Range,Snow Lake
+119,66000,2,3,January,Cold,Plains,"Fort Visit, Heritage",Road,Budget Hotel,Derawar Fort
+120,87000,3,4,February,Mild,Mountains,"Camping, Adventure",Road,Mid-Range,Rama Meadow
+121,75000,2,3,March,Mild,Mountains,"Photography, Trekking",Road,Budget Hotel,Khunjerab Pass
+122,94000,4,5,April,Mild,Mountains,"Nature Tour, Wildlife",Road,Luxury,Deosai National Park
+123,68000,1,2,May,Hot,Plains,"Beach Visit, Relaxation",Road,Budget Hotel,Hawke’s Bay
+124,89000,3,4,June,Hot,Plains,"Boat Rides, Culture",Road,Mid-Range,Manora Island
+125,76000,2,3,July,Mild,Mountains,"Hiking, Nature Photography",Road,Budget Hotel,Dudipatsar Lake
+126,98000,5,6,August,Hot,Plains,"Cultural Events, Heritage",Road,Luxury,Shrine of Shah Abdul Latif Bhittai
+127,63000,1,2,September,Mild,Plains,"Museum Visit, Culture",Road,Budget Hotel,Pakistan Monument Museum
+128,91000,4,5,October,Cold,Mountains,"Glacier Tour, Scenic View",Road,Mid-Range,Passu Cones
+129,70000,2,3,November,Mild,Plains,"Sufi Tourism, Shrines",Road,Budget Hotel,Sehwan Sharif
+130,88000,3,4,December,Cold,Mountains,"Snowfall, Family Tour",Road,Mid-Range,Toli Peer
+131,71000,2,3,January,Cold,Plains,"Sufi Shrine, Culture",Road,Budget Hotel,Uch Sharif
+132,93000,4,5,February,Mild,Mountains,"Photography, Hiking",Road,Luxury,Rupal Valley
+135,50000,3,4,May,Hot,Plains,Historical Architecture,Road,Budget Hotel,Makli Necropolis
+136,92000,5,6,June,Hot,Plains,"Museum Visit, Cultural",Road,Luxury,Sindh Museum
+137,62000,1,2,July,Mild,Plains,"Cultural Tour, Religious",Road,Budget Hotel,Bhit Shah
+138,84000,3,2,August,Hot,Plains,"Crafts Market, Shopping",Road,Mid-Range,Wazir Khan Bazaar
+139,70000,2,3,September,Mild,Plains,"Art, Culture, History",Road,Budget Hotel,Alhamra Arts Council
+140,88000,4,5,October,Cold,Mountains,"Snow Adventure, Nature",Road,Luxury,Fairy Meadows 
